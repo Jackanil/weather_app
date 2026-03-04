@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f3;
+}
+
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.error {
+    color: red;
+}
+
+.weather-card {
+    margin-top: 20px;
+    background: #f7f7f7;
+    padding: 15px;
+}
